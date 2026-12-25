@@ -1,0 +1,5 @@
+/target
+/extension.wasm
+__pycache__/
+*.pyc
+.DS_Store
